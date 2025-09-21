@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CleanSlate</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="icon">🗑️</div>
+      <h1>Clear Site Data</h1>
+    </div>
+    
+    <div class="domain-info">
+      <div class="domain-label">Current Site</div>
+      <div id="currentDomain" class="domain-name">Loading...</div>
+    </div>
+    
+    <div class="options">
+      <div class="option-group">
+        <label class="toggle-container">
+          <input type="checkbox" id="clearCookies" checked>
+          <span class="toggle-slider"></span>
+          <div class="option-content">
+            <div class="option-title">Clear Cookies</div>
+            <div class="option-description">Remove all cookies for this domain</div>
+          </div>
+        </label>
+      </div>
+      
+      <div class="option-group">
+        <label class="toggle-container">
+          <input type="checkbox" id="clearStorage" checked>
+          <span class="toggle-slider"></span>
+          <div class="option-content">
+            <div class="option-title">Clear Storage</div>
+            <div class="option-description">Remove localStorage, IndexedDB, and cache</div>
+          </div>
+        </label>
+      </div>
+    </div>
+    
+    <button id="clearDataBtn" class="clear-button">
+      <span class="button-icon">🗑️</span>
+      Delete Selected Data
+    </button>
+    
+    <div id="statusMessage" class="status-message"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
